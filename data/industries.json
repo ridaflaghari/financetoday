@@ -1,0 +1,470 @@
+{
+"Aerospace & Defense": {
+"sector": "Industrials",
+"what": "Makes aircraft, engines, defense systems and parts, mostly under long contracts with airlines and governments.",
+"drivers": "Defense budgets, airline orders, and how well fixed-price contracts are run. Order backlog shows future work.",
+"watch": "Operating margin, cash conversion"
+},
+"Airlines": {
+"sector": "Industrials",
+"what": "Carries passengers and cargo on scheduled routes, with high fixed costs and thin margins.",
+"drivers": "Fuel prices, travel demand, ticket prices and pilot pay. A few points of empty seats can erase the profit.",
+"watch": "Operating margin, liabilities to equity"
+},
+"Apparel & Luxury Goods": {
+"sector": "Consumer Discretionary",
+"what": "Designs and sells clothing, footwear, accessories and luxury products through its own stores, websites and other retailers.",
+"drivers": "Brand strength, markdowns, tariffs on imported goods, and how much is sold direct to customers.",
+"watch": "Gross margin, inventory days"
+},
+"Auto Parts": {
+"sector": "Consumer Discretionary",
+"what": "Supplies components and systems to carmakers and replacement parts for cars already on the road.",
+"drivers": "How many vehicles carmakers build, raw material costs, and the shift to electric cars.",
+"watch": "Operating margin, inventory days"
+},
+"Automobiles": {
+"sector": "Consumer Discretionary",
+"what": "Designs, builds and sells vehicles, often with a lending arm that finances customers.",
+"drivers": "Car demand, interest rates, price cuts, and the cost of moving to electric models.",
+"watch": "Gross margin, free cash flow margin"
+},
+"Banks": {
+"sector": "Financials",
+"what": "Takes deposits, makes loans, and earns fees from payments, advice and trading.",
+"drivers": "Interest rates, loan growth, and how many borrowers fail to repay.",
+"watch": "Efficiency ratio, return on equity, provision rate"
+},
+"Beverages": {
+"sector": "Consumer Staples",
+"what": "Makes soft drinks, beer, spirits, water and juice, often selling through bottlers and distributors.",
+"drivers": "Pricing power, changing tastes, packaging costs, and currency moves for global brands.",
+"watch": "Gross margin, operating margin"
+},
+"Biotechnology": {
+"sector": "Health Care",
+"what": "Researches new medicines from living systems. Many companies have no product on the market yet.",
+"drivers": "Trial results, drug approvals, patents, and how long the cash lasts.",
+"watch": "Cash and yearly cash use matter more than margins"
+},
+"Building Materials": {
+"sector": "Materials",
+"what": "Produces cement, aggregates, concrete and similar heavy materials, usually sold close to where they are made.",
+"drivers": "Construction activity, public infrastructure spending, and energy costs.",
+"watch": "Operating margin, return on assets"
+},
+"Building Products": {
+"sector": "Industrials",
+"what": "Makes doors, windows, roofing, heating and cooling systems, and other parts of buildings.",
+"drivers": "New home building, renovation spending, and material costs.",
+"watch": "Gross margin, return on equity"
+},
+"Capital Markets": {
+"sector": "Financials",
+"what": "Covers asset managers, brokers, exchanges and investment banks. Shell companies set up for mergers also sit here.",
+"drivers": "Market levels, trading volumes, deal activity, and money flowing in or out of funds.",
+"watch": "Net margin, return on equity"
+},
+"Chemicals": {
+"sector": "Materials",
+"what": "Turns raw materials into industrial chemicals, coatings, fertilizers, crop protection and specialty ingredients.",
+"drivers": "Energy and feedstock costs, factory use, farm demand, and industrial output.",
+"watch": "Gross margin, inventory days"
+},
+"Commercial Services": {
+"sector": "Industrials",
+"what": "Provides outsourced services to businesses, such as waste collection, cleaning, security and printing.",
+"drivers": "Contract renewals, labor costs, and buying smaller rivals.",
+"watch": "Operating margin, free cash flow margin"
+},
+"Computers & Hardware": {
+"sector": "Information Technology",
+"what": "Makes computers, phones, servers, storage and accessories.",
+"drivers": "Product cycles, business technology budgets, chip supply, and AI server demand.",
+"watch": "Gross margin, inventory days"
+},
+"Conglomerates": {
+"sector": "Industrials",
+"what": "Owns several unrelated businesses under one parent.",
+"drivers": "How capital is shared between the businesses. The segment results tell more than the total.",
+"watch": "Return on equity, sales by segment"
+},
+"Construction & Engineering": {
+"sector": "Industrials",
+"what": "Designs and builds large projects such as roads, power plants, data centers and pipelines.",
+"drivers": "Order backlog, project cost overruns, and public and private investment.",
+"watch": "Operating margin, cash conversion"
+},
+"Consumer Lending": {
+"sector": "Financials",
+"what": "Lends to individuals through credit cards, personal loans, car loans and student loans.",
+"drivers": "Job losses, interest rates, and how many borrowers fall behind.",
+"watch": "Return on equity, net margin"
+},
+"Consumer Services": {
+"sector": "Consumer Discretionary",
+"what": "Sells services to people, such as education, child care, fitness, funerals and home services.",
+"drivers": "Household budgets, enrollment or membership numbers, and wages.",
+"watch": "Revenue growth, operating margin"
+},
+"Diversified REITs": {
+"sector": "Real Estate",
+"what": "Owns a mix of property types and pays most of its income to shareholders.",
+"drivers": "Occupancy, rent growth, interest rates, and property values.",
+"watch": "Dividend yield, liabilities to equity"
+},
+"Electric Utilities": {
+"sector": "Utilities",
+"what": "Generates and delivers electricity at prices largely set by regulators.",
+"drivers": "Decisions by regulators, investment in the grid, interest rates, and demand from data centers.",
+"watch": "Return on equity, liabilities to equity"
+},
+"Electrical Equipment": {
+"sector": "Industrials",
+"what": "Makes motors, wiring, power gear, batteries and automation equipment.",
+"drivers": "Factory investment, grid upgrades, data center building, and metal prices.",
+"watch": "Operating margin, revenue growth"
+},
+"Electronic Components & Instruments": {
+"sector": "Information Technology",
+"what": "Makes sensors, connectors, circuit boards and measuring equipment, or assembles electronics for others.",
+"drivers": "Demand from carmakers, industry and data centers, and swings in customer stock levels.",
+"watch": "Gross margin, inventory days"
+},
+"Entertainment": {
+"sector": "Communication Services",
+"what": "Creates and distributes films, series, games, music and live events.",
+"drivers": "Subscriber growth, hit releases, content spending, and advertising.",
+"watch": "Operating margin, free cash flow margin"
+},
+"Fixed & Integrated Telecom": {
+"sector": "Communication Services",
+"what": "Provides broadband, phone, mobile and business network services over its own networks.",
+"drivers": "Customer losses, price competition, network spending, and heavy debt.",
+"watch": "Free cash flow margin, liabilities to equity"
+},
+"Food Products": {
+"sector": "Consumer Staples",
+"what": "Produces packaged food, meat, dairy, snacks and farm commodities.",
+"drivers": "Ingredient costs, price rises, store brands, and changing diets.",
+"watch": "Gross margin, revenue growth"
+},
+"Freight & Logistics": {
+"sector": "Industrials",
+"what": "Moves and arranges the delivery of goods by air, sea and land, and runs warehouses.",
+"drivers": "Trade volumes, shipping rates, fuel, and wages.",
+"watch": "Operating margin, asset turnover"
+},
+"Gas Utilities": {
+"sector": "Utilities",
+"what": "Delivers natural gas to homes and businesses at prices largely set by regulators.",
+"drivers": "Decisions by regulators, weather, pipe replacement spending, and interest rates.",
+"watch": "Return on equity, liabilities to equity"
+},
+"General & Online Retail": {
+"sector": "Consumer Discretionary",
+"what": "Sells a wide range of goods through department stores, discount stores, websites and marketplaces.",
+"drivers": "Consumer spending, delivery costs, price competition, and advertising income.",
+"watch": "Revenue growth, operating margin"
+},
+"Grocery & Drug Retail": {
+"sector": "Consumer Staples",
+"what": "Sells groceries, household goods and prescriptions, on thin margins and fast-moving stock.",
+"drivers": "Food inflation, customer traffic, wages, theft, and membership income.",
+"watch": "Inventory days, asset turnover"
+},
+"Health Care Providers": {
+"sector": "Health Care",
+"what": "Runs hospitals, clinics, health insurance, pharmacy services and drug distribution.",
+"drivers": "Medical costs, government payment rates, patient numbers, and wages.",
+"watch": "Operating margin, cash conversion"
+},
+"Health Care REITs": {
+"sector": "Real Estate",
+"what": "Owns hospitals, senior housing, medical offices and labs, and rents them to operators.",
+"drivers": "The financial health of its tenants, occupancy, and interest rates.",
+"watch": "Dividend yield, liabilities to equity"
+},
+"Health Care Technology": {
+"sector": "Health Care",
+"what": "Sells software and data services to hospitals, doctors, insurers and drug companies.",
+"drivers": "Hospital budgets, contract renewals, and rules on health data.",
+"watch": "Revenue growth, gross margin"
+},
+"Hospitality & Leisure": {
+"sector": "Consumer Discretionary",
+"what": "Runs restaurants, hotels, cruises, casinos and travel services, directly or through franchises.",
+"drivers": "Consumer spending, same-store sales, food and labor costs, and room prices.",
+"watch": "Operating margin, revenue growth"
+},
+"Hotel REITs": {
+"sector": "Real Estate",
+"what": "Owns hotels and earns income that changes nightly with room demand.",
+"drivers": "Occupancy, room rates, business travel, and labor costs.",
+"watch": "Net margin, liabilities to equity"
+},
+"Household Durables": {
+"sector": "Consumer Discretionary",
+"what": "Builds homes and makes furniture, appliances and home electronics.",
+"drivers": "Mortgage rates, housing supply, land costs, and big-ticket spending.",
+"watch": "Gross margin, inventory days"
+},
+"Household Products": {
+"sector": "Consumer Staples",
+"what": "Makes cleaning products, paper goods and other everyday household items.",
+"drivers": "Raw material costs, price rises, store brands, and advertising.",
+"watch": "Gross margin, operating margin"
+},
+"IT Services": {
+"sector": "Information Technology",
+"what": "Advises on, builds and runs technology for other organizations.",
+"drivers": "Business technology budgets, wages, staff use, and AI changing the work.",
+"watch": "Operating margin, cash conversion"
+},
+"Industrial Distribution & Rental": {
+"sector": "Industrials",
+"what": "Supplies tools, parts and equipment to businesses, or rents them out.",
+"drivers": "Factory and construction activity, pricing, and how hard the rental fleet works.",
+"watch": "Operating margin, inventory days"
+},
+"Industrial REITs": {
+"sector": "Real Estate",
+"what": "Owns warehouses and distribution centers rented to retailers and logistics firms.",
+"drivers": "Online shopping, new warehouse supply, rent growth, and interest rates.",
+"watch": "Dividend yield, revenue growth"
+},
+"Insurance": {
+"sector": "Financials",
+"what": "Collects premiums, pays claims, and invests the money held in between.",
+"drivers": "Claims costs, natural disasters, premium prices, and investment income.",
+"watch": "Return on equity, net margin"
+},
+"Internet Media & Services": {
+"sector": "Communication Services",
+"what": "Runs search, social networks, video and online marketplaces, mostly paid for by advertising.",
+"drivers": "Advertising budgets, user numbers and time spent, privacy rules, and AI spending.",
+"watch": "Operating margin, revenue growth"
+},
+"Leisure Products": {
+"sector": "Consumer Discretionary",
+"what": "Makes toys, sports equipment, boats, bikes and other products for free time.",
+"drivers": "Household spending, stock held by retailers, and tariffs.",
+"watch": "Gross margin, inventory days"
+},
+"Life Science Tools": {
+"sector": "Health Care",
+"what": "Sells instruments, supplies and research services to labs and drug companies.",
+"drivers": "Drug company research budgets, government research funding, and demand from China.",
+"watch": "Operating margin, revenue growth"
+},
+"Machinery": {
+"sector": "Industrials",
+"what": "Makes equipment for farms, construction, mining, factories and transport.",
+"drivers": "Commodity prices, building activity, dealer stock levels, and interest rates.",
+"watch": "Operating margin, inventory days"
+},
+"Media": {
+"sector": "Communication Services",
+"what": "Runs TV networks, cable, publishing, radio and advertising agencies.",
+"drivers": "Advertising, viewers leaving cable, and content rights costs.",
+"watch": "Free cash flow margin, liabilities to equity"
+},
+"Medical Devices & Supplies": {
+"sector": "Health Care",
+"what": "Makes surgical tools, implants, scanners, monitors and hospital supplies.",
+"drivers": "Number of procedures, new product approvals, and hospital budgets.",
+"watch": "Gross margin, revenue growth"
+},
+"Mining & Metals": {
+"sector": "Materials",
+"what": "Finds, digs up and processes metals such as gold, copper, iron ore and steel.",
+"drivers": "Metal prices, cost per tonne, ore quality, and permits. Many small companies are still exploring.",
+"watch": "Operating margin, free cash flow margin"
+},
+"Mortgage Finance": {
+"sector": "Financials",
+"what": "Makes, insures or services home loans.",
+"drivers": "Mortgage rates, home sales, refinancing, and missed payments.",
+"watch": "Return on equity, net margin"
+},
+"Mortgage REITs": {
+"sector": "Real Estate",
+"what": "Invests in mortgages and mortgage securities, mostly with borrowed money.",
+"drivers": "The gap between short-term and long-term interest rates, borrowing costs, and loan losses.",
+"watch": "Return on equity, liabilities to equity"
+},
+"Multi-Utilities": {
+"sector": "Utilities",
+"what": "Provides a mix of electricity, gas and sometimes water, at prices largely set by regulators.",
+"drivers": "Decisions by regulators, investment plans, and interest rates.",
+"watch": "Return on equity, liabilities to equity"
+},
+"Networking & Communications Equipment": {
+"sector": "Information Technology",
+"what": "Makes routers, switches, wireless gear and other equipment that connects networks.",
+"drivers": "Spending by telecoms and data centers, and swings in customer stock levels.",
+"watch": "Gross margin, revenue growth"
+},
+"Office REITs": {
+"sector": "Real Estate",
+"what": "Owns office buildings rented to businesses.",
+"drivers": "Remote work, lease renewals, empty space, and refinancing debt at higher rates.",
+"watch": "Dividend yield, liabilities to equity"
+},
+"Oil, Gas & Fuels": {
+"sector": "Energy",
+"what": "Finds, produces, transports and refines oil and gas.",
+"drivers": "Oil and gas prices, production volumes, refining margins, and spending discipline.",
+"watch": "Free cash flow margin, liabilities to equity"
+},
+"Oilfield Services & Equipment": {
+"sector": "Energy",
+"what": "Supplies drilling, equipment and services to oil and gas producers.",
+"drivers": "How much producers spend on drilling, which follows oil prices with a delay.",
+"watch": "Operating margin, revenue growth"
+},
+"Packaging": {
+"sector": "Materials",
+"what": "Makes boxes, cans, bottles and plastic packaging.",
+"drivers": "Paper, metal and plastic prices, and volumes from food and drink customers.",
+"watch": "Gross margin, liabilities to equity"
+},
+"Paper & Wood Products": {
+"sector": "Materials",
+"what": "Produces lumber, pulp, paper and wood panels.",
+"drivers": "Lumber and pulp prices, housing activity, and trade duties.",
+"watch": "Gross margin, inventory days"
+},
+"Payments & Specialty Finance": {
+"sector": "Financials",
+"what": "Processes payments and provides other financial services outside traditional banking.",
+"drivers": "Consumer spending, card and online payment volumes, fees, and competition.",
+"watch": "Operating margin, revenue growth"
+},
+"Personal Care": {
+"sector": "Consumer Staples",
+"what": "Makes beauty, skin care, hygiene and wellness products.",
+"drivers": "Brand demand, spending in China, advertising, and new online brands.",
+"watch": "Gross margin, inventory days"
+},
+"Pharmaceuticals": {
+"sector": "Health Care",
+"what": "Develops, makes and sells medicines, protected by patents for a limited time.",
+"drivers": "Patent expiries, trial results, drug price rules, and new approvals.",
+"watch": "Gross margin, revenue growth"
+},
+"Power Producers & Renewables": {
+"sector": "Utilities",
+"what": "Generates electricity from gas, wind, solar, hydro or nuclear and sells it to the market or under contract.",
+"drivers": "Power prices, long-term contracts, government incentives, and building costs.",
+"watch": "Operating margin, liabilities to equity"
+},
+"Professional Services": {
+"sector": "Industrials",
+"what": "Provides consulting, staffing, payroll, credit data and engineering advice.",
+"drivers": "Hiring levels, business confidence, contract renewals, and AI.",
+"watch": "Operating margin, cash conversion"
+},
+"Rail & Road Transport": {
+"sector": "Industrials",
+"what": "Moves goods by train and truck, and people by car or bus.",
+"drivers": "Freight volumes, prices per load, fuel, and driver costs.",
+"watch": "Operating margin, asset turnover"
+},
+"Real Estate Development & Services": {
+"sector": "Real Estate",
+"what": "Develops, manages and brokers property for other owners.",
+"drivers": "Property sales, interest rates, and rental demand.",
+"watch": "Net margin, liabilities to equity"
+},
+"Residential REITs": {
+"sector": "Real Estate",
+"what": "Owns apartments, single-family rentals and manufactured home communities.",
+"drivers": "Rent growth, occupancy, new supply, and the cost of buying a home instead.",
+"watch": "Dividend yield, revenue growth"
+},
+"Retail REITs": {
+"sector": "Real Estate",
+"what": "Owns shopping centers, malls and stores rented to retailers and restaurants.",
+"drivers": "Tenant health, occupancy, rent growth on new leases, and interest rates.",
+"watch": "Dividend yield, liabilities to equity"
+},
+"Semiconductors & Chip Equipment": {
+"sector": "Information Technology",
+"what": "Designs and makes chips, or the machines used to make them.",
+"drivers": "AI and data center demand, stock levels at customers, factory costs, and export rules.",
+"watch": "Gross margin, inventory days"
+},
+"Shipping": {
+"sector": "Industrials",
+"what": "Moves oil, dry goods, containers and vehicles by sea.",
+"drivers": "Freight rates, new ships joining the fleet, trade routes, and fuel.",
+"watch": "Operating margin, liabilities to equity"
+},
+"Software": {
+"sector": "Information Technology",
+"what": "Builds software sold mostly by subscription to businesses and consumers.",
+"drivers": "New customers, renewals, price rises, and competition from AI products.",
+"watch": "Revenue growth, free cash flow margin"
+},
+"Specialty REITs": {
+"sector": "Real Estate",
+"what": "Owns data centers, cell towers, storage units, billboards, timberland and prisons.",
+"drivers": "Demand for the specific property type, long contracts, and interest rates.",
+"watch": "Dividend yield, revenue growth"
+},
+"Specialty Retail": {
+"sector": "Consumer Discretionary",
+"what": "Sells one category in depth, such as home improvement, clothing, cars, beauty or electronics.",
+"drivers": "Same-store sales, housing and fashion cycles, markdowns, and wages.",
+"watch": "Inventory days, operating margin"
+},
+"Tobacco": {
+"sector": "Consumer Staples",
+"what": "Makes cigarettes, cigars, vapes and nicotine pouches.",
+"drivers": "Falling smoking rates, price rises, taxes, regulation, and smoke-free products.",
+"watch": "Operating margin, dividend yield"
+},
+"Transport Infrastructure": {
+"sector": "Industrials",
+"what": "Runs airports, toll roads, ports and rail infrastructure, usually under long concessions.",
+"drivers": "Traffic volumes, price rules, and investment duties.",
+"watch": "Operating margin, liabilities to equity"
+},
+"Water Utilities": {
+"sector": "Utilities",
+"what": "Supplies water and treats wastewater at prices largely set by regulators.",
+"drivers": "Decisions by regulators, pipe replacement, buying small local systems, and drought.",
+"watch": "Return on equity, liabilities to equity"
+},
+"Wholesale Distributors": {
+"sector": "Consumer Discretionary",
+"what": "Buys goods in bulk and sells them on to retailers and businesses.",
+"drivers": "Volumes, supplier terms, and how tightly stock is managed.",
+"watch": "Inventory days, operating margin"
+},
+"Wireless Telecom": {
+"sector": "Communication Services",
+"what": "Provides mobile phone and data services.",
+"drivers": "Customer growth, monthly bills, phone discounts, and network spending.",
+"watch": "Free cash flow margin, liabilities to equity"
+},
+"Apparel brands": {
+"sector": "Consumer Discretionary",
+"what": "Owns clothing brands and sells through its own stores, websites and other retailers.",
+"drivers": "Brand demand, tariffs on imported goods, markdowns, and how much is sold direct to customers.",
+"watch": "Gross margin, inventory days"
+},
+"Apparel retail": {
+"sector": "Consumer Discretionary",
+"what": "Sells clothing and accessories in its own stores and online, from specialty chains to off-price stores.",
+"drivers": "Fashion trends, customer traffic, markdowns, and store rent.",
+"watch": "Inventory days, operating margin"
+},
+"Footwear": {
+"sector": "Consumer Discretionary",
+"what": "Designs or sells shoes, from global sneaker brands to family shoe stores.",
+"drivers": "Popular styles, tariffs, retailer orders, and markdowns.",
+"watch": "Gross margin, inventory days"
+}
+}
